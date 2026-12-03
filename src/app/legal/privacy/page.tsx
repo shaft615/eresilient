@@ -6,13 +6,13 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How e|Resilient LLC collects, uses, and protects information from visitors to eresilient.com.",
+    "How e|Resilient LLC collects, uses, and protects information from visitors to eresilient.com and users of the riscManager mobile app.",
   alternates: { canonical: `${SITE.url}/legal/privacy` },
 };
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout title="Privacy Policy" effectiveDate="May 2, 2026">
+    <LegalLayout title="Privacy Policy" effectiveDate="December 3, 2026">
       <p>
         {SITE.legalName} (&ldquo;e|Resilient,&rdquo; &ldquo;we,&rdquo;
         &ldquo;us,&rdquo; or &ldquo;our&rdquo;) respects your privacy. This
@@ -21,7 +21,8 @@ export default function PrivacyPage() {
         <Link href="/">{SITE.url.replace(/^https?:\/\//, "")}</Link> (the
         &ldquo;Site&rdquo;) or interact with us directly. It applies to
         information collected through the Site and via the channels described
-        below.
+        below. It also applies to the riscManager mobile app, as described
+        under &ldquo;riscManager Mobile App&rdquo; below.
       </p>
 
       <h2>Information We Collect</h2>
@@ -105,6 +106,54 @@ export default function PrivacyPage() {
         Most browsers let you refuse cookies or alert you when cookies are
         being sent. Refer to your browser&apos;s help documentation to manage
         cookie preferences.
+      </p>
+
+      <h2>riscManager Mobile App</h2>
+
+      <p>
+        This policy also applies to the riscManager mobile app for iOS and
+        Android (the &ldquo;App&rdquo;), published by {SITE.legalName}. On
+        Google Play the App is listed under our studio name, Erie Street
+        Digital. The App is a companion to the riscManager business continuity
+        platform and is available only to people whose organization has a
+        riscManager workspace. Accounts are created by the organization&apos;s
+        administrator, not in the App.
+      </p>
+
+      <p>
+        <strong>Information the App handles.</strong> Your name, email address
+        and account identifier, used to sign you in and to show the plans and
+        actions assigned to you; and content you add in the App, such as notes
+        and status updates on a response. The App also displays your
+        organization&apos;s plans and related records, which your organization
+        controls.
+      </p>
+
+      <p>
+        <strong>What the App does not do.</strong> The App contains no
+        advertising, analytics or tracking software, and it does not access
+        your device&apos;s location, contacts, camera, microphone or files.
+      </p>
+
+      <p>
+        <strong>Service providers.</strong> Clerk provides account sign-in and
+        Supabase hosts the workspace database. Both process information on our
+        behalf.
+      </p>
+
+      <p>
+        <strong>Storage and retention.</strong> Information is sent over
+        encrypted connections. A copy of your organization&apos;s plans and any
+        active response is stored on your device so it can be read offline,
+        and is removed when you sign out. Account and workspace information is
+        kept while your organization&apos;s workspace is active.
+      </p>
+
+      <p>
+        <strong>Deleting your information.</strong> Ask your
+        organization&apos;s riscManager administrator to remove your account,
+        or email us at{" "}
+        <a href={SITE.contact.emailHref}>{SITE.contact.email}</a>.
       </p>
 
       <h2>Your Rights</h2>
