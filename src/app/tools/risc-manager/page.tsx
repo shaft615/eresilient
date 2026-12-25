@@ -2,7 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { Container } from "@/components/container";
 import { CtaButton } from "@/components/cta-button";
-import { RiscWordmark, RiscText } from "@/components/risc-wordmark";
+import { DemoPlayer } from "@/components/demo-video";
+import { RiscWordmark } from "@/components/risc-wordmark";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -11,8 +12,6 @@ export const metadata: Metadata = {
     "Watch the 90-second riscManager overview. One workspace for the whole resilience program: risk assessment, business impact analysis, equipment mapping, continuity plans, threat monitoring, incident response, and exercises.",
   alternates: { canonical: `${SITE.url}/tools/risc-manager` },
 };
-
-const OVERVIEW_VIDEO = "/videos/riscmanager-overview.mp4";
 
 // The narration, word for word. Doubles as the text alternative for the video,
 // which carries no captions — keep it in step with the recording.
@@ -66,31 +65,13 @@ export default function RiscManagerPage() {
             seconds.
           </p>
 
-          <video
-            className="mt-10 aspect-video w-full max-w-5xl rounded-2xl border border-brand-paper/15 bg-black"
-            controls
-            playsInline
-            preload="metadata"
-            width={1920}
-            height={1080}
-            aria-label="riscManager 90-second overview"
-          >
-            <source src={OVERVIEW_VIDEO} type="video/mp4" />
-            <a href={OVERVIEW_VIDEO}>Download the riscManager overview video</a>
-          </video>
-
-          <details className="mt-5 max-w-3xl">
-            <summary className="cursor-pointer text-sm font-semibold text-brand-orange hover:underline">
-              Read the transcript
-            </summary>
-            <div className="mt-4 space-y-3 text-sm leading-relaxed text-brand-taupe">
-              {transcript.map((line) => (
-                <p key={line}>
-                  <RiscText onDark>{line}</RiscText>
-                </p>
-              ))}
-            </div>
-          </details>
+          <DemoPlayer
+            src="/videos/riscmanager-overview.mp4"
+            label="riscManager 90-second overview"
+            transcript={transcript}
+            onDark
+            className="mt-10 max-w-5xl"
+          />
 
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <CtaButton href={SITE.calendly} external>

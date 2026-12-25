@@ -2,7 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { Container } from "@/components/container";
 import { CtaButton } from "@/components/cta-button";
+import { DemoSection } from "@/components/demo-video";
 import { RiscWordmark, RiscText } from "@/components/risc-wordmark";
+import { demos } from "@/content/demos";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -179,6 +181,8 @@ export default function RiscAnalysisPage() {
           </p>
         </Container>
       </section>
+
+      <DemoSection demo={demos.bia} />
 
       {/* Problem */}
       <section className="bg-brand-taupe-light/60 py-20 sm:py-24">
