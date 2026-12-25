@@ -69,9 +69,8 @@ const tools = [
       "Sole-source risk watch with mandatory mitigation plans",
       "Multi-tenant: each client gets an isolated workspace",
     ],
-    href: SITE.calendly,
-    external: true,
-    cta: "Join the waitlist",
+    href: "/tools/risc-manager",
+    cta: "Watch the 90-second overview",
     status: "in-development",
   },
   {
@@ -162,16 +161,7 @@ export default function ToolsIndexPage() {
 
                 <div className="mt-7 flex-1" />
 
-                {t.external ? (
-                  <a
-                    href={t.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 self-start text-sm font-semibold text-brand-orange hover:underline"
-                  >
-                    <RiscText>{t.cta}</RiscText> <span aria-hidden>→</span>
-                  </a>
-                ) : t.featured ? (
+                {t.featured ? (
                   <CtaButton href={t.href} className="self-start">
                     {t.cta}
                   </CtaButton>

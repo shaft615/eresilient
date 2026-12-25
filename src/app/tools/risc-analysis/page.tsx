@@ -151,7 +151,7 @@ export default function RiscAnalysisPage() {
             The lowercase &ldquo;risc&rdquo; prefix is shared across our
             tools and originates with{" "}
             <Link
-              href="/tools"
+              href="/tools/risc-manager"
               className="font-semibold hover:underline"
             >
               <RiscText>riscManager.com™</RiscText>
