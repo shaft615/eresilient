@@ -75,7 +75,7 @@ export default function RiscManagerPage() {
 
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <CtaButton href={SITE.calendly} external>
-              Join the waitlist
+              Book a demo
             </CtaButton>
             <CtaButton
               href="https://riscmanager.com"
