@@ -21,7 +21,7 @@ const pillars = [
     summary:
       "The moment something happens, riscResponse™ turns a written plan into a live response. Declare the incident, classify its severity, and the right response and continuity plans activate — no scramble to find the binder while the clock runs.",
     bullets: [
-      "Incident declaration with severity classification (Sev 1–4)",
+      "Incident declaration with severity classification",
       "Activation authority captured — who can declare, who must be told",
       "One-click activation pulls the relevant response and continuity plans",
       "Auto-notification to the response team the moment the incident opens",
