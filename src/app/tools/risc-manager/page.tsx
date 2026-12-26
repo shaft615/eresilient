@@ -67,6 +67,7 @@ export default function RiscManagerPage() {
 
           <DemoPlayer
             src="/videos/riscmanager-overview.mp4"
+            poster="/videos/riscmanager-overview.jpg"
             label="riscManager 90-second overview"
             transcript={transcript}
             onDark
