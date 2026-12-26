@@ -4,8 +4,10 @@ import { notFound } from "next/navigation";
 import { Container } from "@/components/container";
 import { CtaButton } from "@/components/cta-button";
 import { RiscText } from "@/components/risc-wordmark";
+import { DemoSection } from "@/components/demo-video";
 import { JsonLd } from "@/components/json-ld";
 import { serviceSchema } from "@/lib/structured-data";
+import { getServiceDemo } from "@/content/demos";
 import { getRelatedServices, getService, services } from "@/content/services";
 import { SITE } from "@/lib/site";
 
@@ -46,6 +48,7 @@ export default async function ServicePage({
   if (!service) notFound();
 
   const related = getRelatedServices(service.slug);
+  const demo = getServiceDemo(service.slug);
 
   return (
     <>
@@ -105,6 +108,8 @@ export default async function ServicePage({
           </p>
         </Container>
       </section>
+
+      {demo && <DemoSection demo={demo} />}
 
       {/* Whats included + Deliverables */}
       <section className="section-warm py-20">

@@ -8,7 +8,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Tools — practitioner workspaces for business continuity",
   description:
-    "Purpose-built workspaces e|Resilient uses to deliver engagements — and that clients use between engagements. Risk Assessment, riscManager (supply chain), and the BCP Readiness Scorecard.",
+    "Purpose-built workspaces e|Resilient uses to deliver engagements — and that clients use between engagements. riscManager, business impact analysis, risk assessment, and the BCP Readiness Scorecard.",
   alternates: { canonical: `${SITE.url}/tools` },
 };
 
@@ -26,7 +26,6 @@ const tools = [
     ],
     href: "/tools/risc-analysis",
     cta: "Explore riscAnalysis™",
-    status: "available",
   },
   {
     name: "riscScope™",
@@ -41,7 +40,6 @@ const tools = [
     ],
     href: "/tools/risc-scope",
     cta: "Explore riscScope™",
-    status: "available",
   },
   {
     name: "riscResponse™",
@@ -56,23 +54,21 @@ const tools = [
     ],
     href: "/tools/risc-response",
     cta: "Explore riscResponse™",
-    status: "in-development",
+    inDevelopment: true,
   },
   {
     name: "riscManager.com™",
-    badge: "Risk Intelligent Supply Chain",
+    badge: "The full resilience platform",
     summary:
-      "The operating layer for a Risk Intelligent Supply Chain. Inventory every product by recovery posture (Can / Could / Cannot), map suppliers down to raw materials, and surface sole-source dependencies with mitigation plans attached.",
+      "One workspace for the whole resilience program. Score the threats at each site, run the business impact analysis, generate continuity plans from it, and run the response from one console when something happens — with supply chain mapped down to the raw material.",
     bullets: [
-      "Product-level recovery category (Can / Could / Cannot)",
-      "Supply chain mapping: raw materials and semi-finished inputs to source",
-      "Sole-source risk watch with mandatory mitigation plans",
-      "Multi-tenant: each client gets an isolated workspace",
+      "Risk assessment and business impact analysis, site by site",
+      "Continuity plans generated from your BIA, not a blank page",
+      "Live threat monitoring, plan activation, and guided exercises",
+      "Supply chain mapping to source, with sole-source mitigation plans",
     ],
-    href: SITE.calendly,
-    external: true,
-    cta: "Join the waitlist",
-    status: "in-development",
+    href: "/tools/risc-manager",
+    cta: "Watch the 90-second overview",
   },
   {
     name: "BCP Readiness Scorecard",
@@ -88,7 +84,6 @@ const tools = [
     ],
     href: "/scorecard",
     cta: "Take the scorecard",
-    status: "available",
   },
 ];
 
@@ -131,7 +126,7 @@ export default function ToolsIndexPage() {
                   >
                     {t.badge}
                   </span>
-                  {t.status === "in-development" && (
+                  {t.inDevelopment && (
                     <span className="inline-flex items-center rounded-full border border-brand-taupe-mid bg-brand-taupe-light/60 px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-brand-ink-light">
                       In development
                     </span>
@@ -162,16 +157,7 @@ export default function ToolsIndexPage() {
 
                 <div className="mt-7 flex-1" />
 
-                {t.external ? (
-                  <a
-                    href={t.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 self-start text-sm font-semibold text-brand-orange hover:underline"
-                  >
-                    <RiscText>{t.cta}</RiscText> <span aria-hidden>→</span>
-                  </a>
-                ) : t.featured ? (
+                {t.featured ? (
                   <CtaButton href={t.href} className="self-start">
                     {t.cta}
                   </CtaButton>
