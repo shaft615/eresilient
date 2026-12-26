@@ -10,7 +10,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "riscResponse™ — Incident Response & Activation Platform",
   description:
-    "riscResponse™ is the incident response and activation workspace in the RISC family from e|Resilient. ISO 22301:2019 §8.4 and ISO 22320 aligned. Declare an incident, activate the right response and continuity plans, coordinate the team from one source of truth, and capture every decision in a time-stamped log — so the response is managed, not improvised. In development; join the early-access waitlist.",
+    "riscResponse™ is the incident response and activation workspace in the RISC family from e|Resilient. ISO 22301:2019 §8.4 and ISO 22320 aligned. Declare an incident, activate the right response and continuity plans, coordinate the team from one source of truth, and capture every decision in a time-stamped log — so the response is managed, not improvised. Book a demo.",
   alternates: { canonical: `${SITE.url}/tools/risc-response` },
 };
 
@@ -21,7 +21,7 @@ const pillars = [
     summary:
       "The moment something happens, riscResponse™ turns a written plan into a live response. Declare the incident, classify its severity, and the right response and continuity plans activate — no scramble to find the binder while the clock runs.",
     bullets: [
-      "Incident declaration with severity classification (Sev 1–4)",
+      "Incident declaration with severity classification",
       "Activation authority captured — who can declare, who must be told",
       "One-click activation pulls the relevant response and continuity plans",
       "Auto-notification to the response team the moment the incident opens",
@@ -110,9 +110,6 @@ export default function RiscResponsePage() {
                 ISO 22301:2019 §8.4 · ISO 22320
               </span>
             </div>
-            <span className="inline-flex items-center rounded-full border border-brand-paper/25 bg-brand-paper/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-brand-taupe">
-              In development
-            </span>
           </div>
 
           <h1 className="mt-6 text-4xl leading-[1.05] sm:text-5xl lg:text-6xl">
@@ -135,7 +132,7 @@ export default function RiscResponsePage() {
 
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <CtaButton href={SITE.calendly} external>
-              Join the waitlist
+              Book a demo
             </CtaButton>
             <CtaButton href="#access" variant="ghost-on-dark">
               How to get access
@@ -347,55 +344,51 @@ export default function RiscResponsePage() {
       >
         <Container width="wide">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="inline-flex items-center rounded-full border border-brand-taupe-mid bg-brand-paper px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-brand-ink-light">
-              In development
-            </span>
-            <h2 className="mt-4 font-display text-3xl text-brand-maroon sm:text-4xl">
-              Coming to the RISC family.
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-brand-orange">
+              How to Get Access
+            </p>
+            <h2 className="mt-3 font-display text-3xl text-brand-maroon sm:text-4xl">
+              Two paths in.
             </h2>
             <p className="mt-4 text-base leading-relaxed text-brand-ink-mid">
-              <RiscText>riscResponse™</RiscText> is in active development. Join the waitlist to
-              shape it and get first access when it ships — or, if you need
-              response capability today, e|Resilient delivers it hands-on
-              through our Crisis Management and Emergency Response engagements.
+              <RiscText>riscResponse™</RiscText> is available now. See it in a
+              live demo, or work with e|Resilient to build the response plans
+              it runs on.
             </p>
           </div>
 
           <div className="mt-14 grid gap-6 md:grid-cols-2">
             <div className="surface-card flex h-full flex-col rounded-2xl border border-brand-taupe-mid p-8">
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-orange">
-                Path 1 · Early access
+                Path 1 · Live demo
               </p>
               <h3 className="mt-2 font-display text-2xl text-brand-maroon">
-                Be first when <RiscText>riscResponse™</RiscText> ships
+                See <RiscText>riscResponse™</RiscText> run an incident
               </h3>
               <p className="mt-4 flex-1 text-sm leading-relaxed text-brand-ink-mid">
-                Join the waitlist and we&apos;ll bring you into early access
-                as the workspace matures. Waitlist members help shape the
-                response model — the severity scale, the action checklists,
-                the AAR format — and get it inside their e|Resilient
-                workspace ahead of general availability.
+                In 30 minutes, we&apos;ll activate a plan, work the response
+                from the console, and close it out with the after-action
+                review. Bring a scenario your team worries about, and
+                we&apos;ll talk through how your organization would run it.
               </p>
               <div className="mt-6">
                 <CtaButton href={SITE.calendly} external>
-                  Join the waitlist
+                  Book a demo
                 </CtaButton>
               </div>
             </div>
 
             <div className="surface-card flex h-full flex-col rounded-2xl border border-brand-taupe-mid p-8">
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-orange">
-                Path 2 · Available today
+                Path 2 · With our team
               </p>
               <h3 className="mt-2 font-display text-2xl text-brand-maroon">
-                Need response capability now?
+                Need the plans behind it?
               </h3>
               <p className="mt-4 flex-1 text-sm leading-relaxed text-brand-ink-mid">
-                You don&apos;t have to wait for the workspace to get the
-                capability. While <RiscText>riscResponse™</RiscText> is in
-                development, e|Resilient builds and runs the same response
-                discipline
-                with you directly through our{" "}
+                A response is only as good as the plan it activates.
+                e|Resilient builds the plans, team roles, and escalation
+                criteria with you through our{" "}
                 <Link
                   href="/services/crisis-management"
                   className="font-semibold text-brand-orange hover:underline"
@@ -426,9 +419,9 @@ export default function RiscResponsePage() {
             Stop letting the first hour decide the outcome.
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-brand-taupe">
-            Join the <RiscText onDark>riscResponse™</RiscText> waitlist, or schedule a 30-minute
-            consultation and we&apos;ll walk through how e|Resilient runs
-            incident response today — and where the workspace is headed.
+            Schedule a 30-minute consultation. We&apos;ll show you{" "}
+            <RiscText onDark>riscResponse™</RiscText> in action and walk through
+            how your team would run its next incident.
           </p>
           <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
             <CtaButton href={SITE.calendly} external>
