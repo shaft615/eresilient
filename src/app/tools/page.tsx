@@ -8,7 +8,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Tools — practitioner workspaces for business continuity",
   description:
-    "Purpose-built workspaces e|Resilient uses to deliver engagements — and that clients use between engagements. riscManager, business impact analysis, risk assessment, incident response, and the BCP Readiness Scorecard.",
+    "Purpose-built workspaces e|Resilient uses to deliver engagements — and that clients use between engagements. riscManager, business impact analysis, risk assessment, and the BCP Readiness Scorecard.",
   alternates: { canonical: `${SITE.url}/tools` },
 };
 
@@ -54,6 +54,7 @@ const tools = [
     ],
     href: "/tools/risc-response",
     cta: "Explore riscResponse™",
+    inDevelopment: true,
   },
   {
     name: "riscManager.com™",
@@ -125,6 +126,11 @@ export default function ToolsIndexPage() {
                   >
                     {t.badge}
                   </span>
+                  {t.inDevelopment && (
+                    <span className="inline-flex items-center rounded-full border border-brand-taupe-mid bg-brand-taupe-light/60 px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-brand-ink-light">
+                      In development
+                    </span>
+                  )}
                 </div>
 
                 <h2 className="mt-5 font-display text-2xl text-brand-maroon">
